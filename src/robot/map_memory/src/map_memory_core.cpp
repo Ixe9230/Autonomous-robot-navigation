@@ -61,7 +61,10 @@ void MapMemoryCore::fuseCostmap(const nav_msgs::msg::OccupancyGrid& costmap, dou
       if (gx < 0 || gx >= global_w || gy < 0 || gy >= global_h) continue; // out of global map bounds
 
       int global_idx = gy * global_w + gx;
-      global_map_.data[global_idx] = value; //new data overwrites old, per the assignment doc
+      // keep the higher cost so walls we saw earlier dont get erased when theyre out of view
+      if (value > global_map_.data[global_idx]) {
+        global_map_.data[global_idx] = value;
+      }      
     }
   }
 }

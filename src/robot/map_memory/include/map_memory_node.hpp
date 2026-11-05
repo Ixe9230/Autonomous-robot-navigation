@@ -39,7 +39,7 @@ class MapMemoryNode : public rclcpp::Node {
     double current_yaw_ = 0.0;
     bool should_update_map_ = false;
 
-    const double distance_threshold_ = 1.5; //meters
+    const double distance_threshold_ = 0.5; //meters
 };
 
 #endif

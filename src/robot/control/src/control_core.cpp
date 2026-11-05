@@ -6,9 +6,9 @@ namespace robot
 
 ControlCore::ControlCore(const rclcpp::Logger& logger)
   : logger_(logger),
-    lookahead_distance_(1.0),
+    lookahead_distance_(1.5),
     goal_tolerance_(0.3),
-    linear_speed_(0.5) {}
+    linear_speed_(1.0) {}
 
 double ControlCore::computeDistance(const geometry_msgs::msg::Point& a, const geometry_msgs::msg::Point& b) {
   double dx = a.x - b.x;

@@ -73,6 +73,15 @@ class PlannerCore {
 
     //straight-line distance heuristic
     double heuristic(const CellIndex& a, const CellIndex& b) const;
+
+        // does the actual A* search using whatever walkable_limit_ is right now
+    bool searchPath(const nav_msgs::msg::OccupancyGrid& map,
+                    double start_x, double start_y,
+                    double goal_x, double goal_y,
+                    nav_msgs::msg::Path& path);
+
+    // cells with a cost above this count as blocked
+    int walkable_limit_ = 80;
 };
 
 }

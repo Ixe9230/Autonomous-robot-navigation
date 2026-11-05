@@ -10,7 +10,7 @@ CostmapCore::CostmapCore(const rclcpp::Logger& logger)
     resolution_(0.1), //10cm per cell
     width_(300), //300 cells = 30m since resolution is 0.1
     height_(300),
-    inflation_radius_(1.0), //1m buffer around obstacles
+    inflation_radius_(1.5), //1m buffer around obstacles
     max_cost_(100)
 
 {
