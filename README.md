@@ -116,12 +116,11 @@ src/samples/   Example ROS 2 nodes from the template
 watod          Wrapper around Docker Compose
 ```
 
-## License
-
-[Apache 2.0](LICENSE)
-
 ## Demo
 
 <img width="560" height="624" alt="demo" src="https://github.com/user-attachments/assets/8ac330e4-dfe7-4e53-a60e-0e82b685be2b" />
 
+## License
+
+[Apache 2.0](LICENSE)
 
