@@ -2,7 +2,7 @@
 
 A ROS 2 navigation stack for a simulated differential-drive robot. Click a goal point in Foxglove and the robot maps its surroundings with lidar, plans a path around obstacles with A*, and drives there using pure pursuit.
 
-This is my solution to the [WATonomous](https://wiki.watonomous.ca/) ASD admissions assignment. The simulation, Docker setup, `watod` tooling and `odometry_spoof` node come from the [assignment template](https://github.com/WATonomous/wato_asd_training). I implemented the `costmap`, `map_memory`, `planner` and `control` nodes.
+The simulation, Docker setup, `watod` tooling and `odometry_spoof` node come from the [assignment template](https://github.com/WATonomous/wato_asd_training). I implemented the `costmap`, `map_memory`, `planner` and `control` nodes.
 
 **Built with:** ROS 2 Humble, C++, Gazebo Fortress, Foxglove, Docker
 
